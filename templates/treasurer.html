@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Treasurer</h3>
+
+<div class="alert alert-info">
+  <strong>Total Budget:</strong> {{ total_budget_sum }} |
+  <strong>Spent:</strong> {{ total_spent_sum }} |
+  <strong>Remaining:</strong> {{ remaining_sum }}
+</div>
+<form method="POST" action="{{ url_for('add_treasurer') }}" class="row g-2 mb-4">
+  <input type="number" name="total_budget" class="form-control col" placeholder="Total Budget" required>
+  <input name="usage_name" class="form-control col" placeholder="Usage Name" required>
+  <input type="number" name="usage_amount" class="form-control col" placeholder="Usage Amount" required>
+  <input type="date" name="date" class="form-control col" required>
+  <input name="day" class="form-control col" placeholder="Day" required>
+  <button class="btn btn-success col-auto">Add</button>
+</form>
+
+<table class="table table-striped datatable">
+<thead><tr><th>Total Budget</th><th>Remaining</th><th>Usage</th><th>Amount</th><th>Date</th><th>Day</th><th>Action</th></tr></thead>
+<tbody>
+{% for row in data %}
+<tr>
+  <td>{{ row.total_budget }}</td>
+  <td>{{ row.remaining_budget }}</td>
+  <td>{{ row.usage_name }}</td>
+  <td>{{ row.usage_amount }}</td>
+  <td>{{ row.date }}</td>
+  <td>{{ row.day }}</td>
+  <td><a href="{{ url_for('delete_treasurer', id=row.id) }}" class="btn btn-danger btn-sm">Delete</a></td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endblock %}

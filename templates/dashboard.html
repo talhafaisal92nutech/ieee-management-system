@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3 class="mb-4">Dashboard</h3>
+
+<div class="row g-3">
+
+  {% if role in ['vp','president'] %}
+    <div class="col-md-4 col-sm-6">
+      <a href="{{ url_for('nominations') }}" class="dashboard-btn">Nomination</a>
+    </div>
+  {% endif %}
+
+  {% if role in ['vp','president','gs'] %}
+    <div class="col-md-4 col-sm-6">
+      <a href="{{ url_for('events') }}" class="dashboard-btn">Events</a>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <a href="{{ url_for('events_record_keeping') }}" class="dashboard-btn" style="background: linear-gradient(90deg, #6c757d, #555b61);">Record Keeping</a>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <a href="{{ url_for('events_documentation') }}" class="dashboard-btn" style="background: linear-gradient(90deg, #6c757d, #555b61);">Documentation</a>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <a href="{{ url_for('events_reports') }}" class="dashboard-btn" style="background: linear-gradient(90deg, #6c757d, #555b61);">Reports</a>
+      {# If you also want a direct "Generate PDF" button on the dashboard, uncomment below: #}
+      {# <div class="mt-2">
+           <a href="{{ url_for('events_reports_generate') }}" class="btn btn-sm btn-success">Generate PDF Report</a>
+         </div> #}
+    </div>
+  {% endif %}
+
+  {% if role in ['vp','president','treasurer'] %}
+    <div class="col-md-4 col-sm-6">
+      <a href="{{ url_for('treasurer') }}" class="dashboard-btn" style="background: linear-gradient(90deg, #28a745, #1e7e34);">Treasurer</a>
+    </div>
+  {% endif %}
+
+  {% if role in ['vp','president'] %}
+    <div class="col-md-4 col-sm-6">
+      <a href="{{ url_for('wie') }}" class="dashboard-btn" style="background: linear-gradient(90deg, #ff4081, #c2185b);">WIE</a>
+    </div>
+  {% endif %}
+
+</div>
+{% endblock %}

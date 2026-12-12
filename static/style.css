@@ -1,0 +1,190 @@
+/* ===== General Styling ===== */
+body {
+    background: linear-gradient(135deg, #e6f0f9, #ffffff);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background: linear-gradient(90deg, #0088cc, #005f99);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+.navbar-brand img {
+    margin-right: 10px;
+}
+.navbar .text-white {
+    font-weight: 500;
+}
+
+/* ===== Headings ===== */
+h3 {
+    color: #005f99;
+    font-weight: 700;
+    border-bottom: 2px solid #0088cc;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* ===== Cards ===== */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    overflow: hidden;
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.card-header {
+    background: linear-gradient(90deg, #0088cc, #005f99);
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* ===== Login Page Special ===== */
+.card.shadow {
+    background: white;
+}
+.card-body input {
+    border-radius: 8px;
+}
+.card-body button {
+    border-radius: 8px;
+    background: linear-gradient(90deg, #0088cc, #005f99);
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.card-body button:hover {
+    background: linear-gradient(90deg, #0099e6, #0066b3);
+    transform: translateY(-2px);
+}
+
+/* ===== Buttons ===== */
+.btn {
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+.btn-primary {
+    background: linear-gradient(90deg, #0088cc, #005f99);
+    border: none;
+}
+.btn-primary:hover {
+    background: linear-gradient(90deg, #0099e6, #0066b3);
+    transform: translateY(-2px);
+}
+.btn-secondary {
+    background: linear-gradient(90deg, #6c757d, #555b61);
+    border: none;
+}
+.btn-secondary:hover {
+    background: linear-gradient(90deg, #7d858c, #3e4347);
+    transform: translateY(-2px);
+}
+.btn-success {
+    background: linear-gradient(90deg, #28a745, #1e7e34);
+    border: none;
+}
+.btn-success:hover {
+    background: linear-gradient(90deg, #34c759, #218838);
+    transform: translateY(-2px);
+}
+.btn-danger {
+    background: linear-gradient(90deg, #dc3545, #a71d2a);
+    border: none;
+}
+.btn-danger:hover {
+    background: linear-gradient(90deg, #e74c3c, #922b21);
+    transform: translateY(-2px);
+}
+
+/* ===== Dashboard Buttons Special ===== */
+.dashboard-btn {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #0088cc, #005f99);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.dashboard-btn:hover {
+    background: linear-gradient(90deg, #0099e6, #0066b3);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ===== Form Inputs ===== */
+input, select {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 8px 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+input:focus, select:focus {
+    border-color: #0088cc;
+    box-shadow: 0 0 5px rgba(0,136,204,0.5);
+    outline: none;
+}
+
+/* ===== Tables ===== */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+.table thead {
+    background: linear-gradient(90deg, #0088cc, #005f99);
+    color: white;
+    font-weight: 600;
+}
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+.table tbody tr:hover {
+    background-color: rgba(0, 136, 204, 0.08);
+}
+
+/* ===== Alerts ===== */
+.alert {
+    border-radius: 8px;
+    font-weight: 500;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* ===== File Inputs ===== */
+input[type="file"] {
+    padding: 6px;
+    background: #fff;
+    border-radius: 6px;
+}
+
+/* ===== DataTables Overrides ===== */
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    border-radius: 6px;
+    padding: 4px 10px;
+}
+
+/* ===== Mobile Adjustments ===== */
+@media (max-width: 768px) {
+    .btn, .dashboard-btn {
+        margin-bottom: 8px;
+        width: 100%;
+    }
+}

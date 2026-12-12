@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Event Record Keeping</h3>
+
+<form method="POST"
+      action="{{ url_for('events_record_keeping_upload') }}"
+      enctype="multipart/form-data"
+      class="mb-4">
+  <input type="file" name="file" required>
+  <button class="btn btn-success">Upload</button>
+</form>
+
+<table class="table table-striped datatable">
+  <thead>
+    <tr><th>File</th><th>Action</th></tr>
+  </thead>
+  <tbody>
+    {% for f in files %}
+    <tr>
+      <td>
+        <a href="{{ url_for('uploaded_file', filename=f.filename) }}" target="_blank">
+          {{ f.filename }}
+        </a>
+      </td>
+      <td>
+        <a href="{{ url_for('events_record_keeping_delete', id=f.id) }}"
+           class="btn btn-danger btn-sm">
+          Delete
+        </a>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

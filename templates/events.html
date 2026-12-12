@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Events</h3>
+<form method="POST" action="{{ url_for('add_event') }}" class="row g-2 mb-4">
+  <input type="date" name="date" class="form-control col" required>
+  <input name="day" class="form-control col" placeholder="Day" required>
+  <input name="name" class="form-control col" placeholder="Event Name" required>
+  <input name="venue" class="form-control col" placeholder="Venue" required>
+  <input type="number" name="budget" class="form-control col" placeholder="Budget" required>
+  <button class="btn btn-success col-auto">Add</button>
+</form>
+
+<table class="table table-striped datatable">
+<thead><tr><th>Date</th><th>Day</th><th>Name</th><th>Venue</th><th>Budget</th><th>Action</th></tr></thead>
+<tbody>
+{% for row in data %}
+<tr>
+  <td>{{ row.date }}</td>
+  <td>{{ row.day }}</td>
+  <td>{{ row.name }}</td>
+  <td>{{ row.venue }}</td>
+  <td>{{ row.budget }}</td>
+  <td><a href="{{ url_for('delete_event', id=row.id) }}" class="btn btn-danger btn-sm">Delete</a></td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endblock %}

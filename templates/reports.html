@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Event Reports</h3>
+
+<a href="{{ url_for('events_reports_generate') }}" 
+   class="btn btn-primary">
+   Generate PDF Report
+</a>
+{% endblock %}
