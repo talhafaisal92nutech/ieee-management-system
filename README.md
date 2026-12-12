@@ -2,6 +2,8 @@
 
 A Flask web app for running an IEEE student branch: role-based logins (President, Vice President, General Secretary, Treasurer), event records, documentation uploads, nominations, WIE page and PDF report generation. Built for the IEEE NUTECH Student Branch.
 
+**Live demo:** https://talhafaisal92.pythonanywhere.com
+
 ## Run it locally
 
 ```
