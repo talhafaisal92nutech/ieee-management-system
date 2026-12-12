@@ -19,4 +19,4 @@ The app is ready for Render/Railway/Heroku-style platforms: `Procfile` runs guni
 
 ## Author
 
-Muhammad Talha — Vice Chair, IEEE NUTECH Student Branch.
+Muhammad Talha — Former Vice Chair, IEEE NUTECH Student Branch (2025).
